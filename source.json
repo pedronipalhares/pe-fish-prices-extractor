@@ -1,0 +1,24 @@
+{
+  "name": "Peru · Fish prices",
+  "hosts": [
+    "estadisticas.bcrp.gob.pe"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "pe_fish_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "PE_FISH_PRICES_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "PE_FISH_PRICES_MONTHLY.csv"
+      ]
+    }
+  ]
+}
